@@ -1,0 +1,111 @@
+/* Hallmark v2.0.0 · theme: custom (precision-instrument) · genre: modern-minimal · scope: app */
+/* Critique: dark-default performance instrument with crisp light toggle, zero CDN deps, tabular metrics, distinct sync vs async palettes. */
+
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-canvas: #0e1014;
+  --bg-surface: #151921;
+  --bg-surface-elevated: #1b202b;
+  --bg-subtle: #1e2430;
+  --bg-tooltip: #0b0d11;
+  --ink-primary: #edf0f5;
+  --ink-secondary: #9aa3b2;
+  --ink-muted: #768092;
+  --ink-inverse: #0e1014;
+  --border-hairline: #252c38;
+  --border-strong: #394354;
+
+  --accent-focus: #38bdf8;
+  --accent-action: #edf0f5;
+  --accent-action-hover: #d5dce6;
+  --accent-brand: #22b8cf;
+  --accent-brand-soft: rgba(34, 184, 207, 0.14);
+  --accent-error: #ff8080;
+  --accent-error-bg: rgba(224, 82, 82, 0.14);
+  --accent-warn-bg: rgba(245, 197, 66, 0.12);
+  --accent-warn-ink: #f7cf68;
+  --accent-danger: #f06565;
+
+  --match-stroke: #ffffff;
+  --match-fill: #f5c542;
+
+  /* Flamegraph palettes */
+  --frame-root: #2a3140;
+  --frame-root-text: #edf0f5;
+  --frame-thread: #485468;
+  --frame-async-1: #1d6496;
+  --frame-async-2: #1979a3;
+  --frame-async-3: #14537c;
+  --frame-sync-1: #c9582e;
+  --frame-sync-2: #d97336;
+  --frame-sync-3: #b44c26;
+  --frame-sync-4: #dd883c;
+  --frame-sync-5: #bf6229;
+  --frame-sync-6: #a34424;
+  --frame-text-dark: #111317;
+  --frame-text-light: #ffffff;
+
+  /* Shadows */
+  --shadow-panel: 0 1px 0 rgba(255, 255, 255, 0.03), 0 8px 24px rgba(0, 0, 0, 0.28);
+  --shadow-tooltip: 0 10px 28px rgba(0, 0, 0, 0.55);
+
+  /* Typography (local system stacks — zero CDN calls) */
+  --font-display: "Segoe UI Variable Display", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Cascadia Code", "Cascadia Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --container-max: 1440px;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-canvas: #f4f2ec;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #faf9f5;
+  --bg-subtle: #ece9e1;
+  --bg-tooltip: #151921;
+  --ink-primary: #17191d;
+  --ink-secondary: #4f5662;
+  --ink-muted: #666f7d;
+  --ink-inverse: #f7f6f2;
+  --border-hairline: #d8d3c7;
+  --border-strong: #b6afa0;
+
+  --accent-focus: #0b57d0;
+  --accent-action: #17191d;
+  --accent-action-hover: #30343d;
+  --accent-brand: #0c6e81;
+  --accent-brand-soft: rgba(12, 110, 129, 0.1);
+  --accent-error: #a61b1b;
+  --accent-error-bg: #fceaea;
+  --accent-warn-bg: #fdf4e3;
+  --accent-warn-ink: #7c4d03;
+  --accent-danger: #b42318;
+
+  --match-stroke: #111317;
+  --match-fill: #f6c445;
+
+  /* Flamegraph palettes */
+  --frame-root: #d9d4c9;
+  --frame-root-text: #17191d;
+  --frame-thread: #4e5d70;
+  --frame-async-1: #1e5f8e;
+  --frame-async-2: #2471a3;
+  --frame-async-3: #184c72;
+  --frame-sync-1: #c9582e;
+  --frame-sync-2: #d67134;
+  --frame-sync-3: #b34925;
+  --frame-sync-4: #de8a3e;
+  --frame-sync-5: #bf6429;
+  --frame-sync-6: #9e4222;
+  --frame-text-dark: #111317;
+  --frame-text-light: #ffffff;
+
+  --shadow-panel: 0 1px 2px rgba(23, 25, 29, 0.05);
+  --shadow-tooltip: 0 8px 22px rgba(15, 23, 42, 0.25);
+}

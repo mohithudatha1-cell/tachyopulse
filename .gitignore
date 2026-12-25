@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+
+# Raw profiler output and benchmark runs (regenerated locally)
+samples/
+*.samples.json
+benchmarks/results/*
+!benchmarks/results/.gitkeep
+!benchmarks/results/mid-review-overhead.json
+!benchmarks/results/mid-review-blockers-20ms.jsonl
+
+# Dashboard build output and dependencies
+dashboard/node_modules/
+dashboard/dist/
+!dashboard/public/samples/
+!dashboard/public/samples/**
+
+# Rust build output (added later if the Rust boundary is verified)
+compiler/rust/target/
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
